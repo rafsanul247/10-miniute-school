@@ -120,7 +120,12 @@ class _NoticeCardState extends State<NoticeCard>
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      _Header(notice: notice, serverTime: widget.serverTime),
+                      _Header(
+                        notice: notice,
+                        serverTime: widget.serverTime,
+                        // Being read right now, so not faded yet.
+                        isFaded: notice.isRead && !widget.isOpen,
+                      ),
                       _Body(notice: notice, height: _height),
                       if (notice.link case final link?)
                         _AttachmentChip(
@@ -139,10 +144,15 @@ class _NoticeCardState extends State<NoticeCard>
 }
 
 class _Header extends StatelessWidget {
-  const _Header({required this.notice, required this.serverTime});
+  const _Header({
+    required this.notice,
+    required this.serverTime,
+    required this.isFaded,
+  });
 
   final Notice notice;
   final DateTime serverTime;
+  final bool isFaded;
 
   @override
   Widget build(BuildContext context) {
@@ -161,12 +171,12 @@ class _Header extends StatelessWidget {
           width: 44,
           height: 44,
           decoration: BoxDecoration(
-            color: notice.isRead ? colors.readIconTile : colors.iconTile,
+            color: isFaded ? colors.readIconTile : colors.iconTile,
             borderRadius: Corner.tile,
           ),
           child: Icon(
             notice.category.icon(isRead: notice.isRead),
-            color: notice.isRead ? colors.readText : colors.accentText,
+            color: isFaded ? colors.readText : colors.accentText,
           ),
         ),
         const SizedBox(width: Gap.md),
@@ -178,7 +188,7 @@ class _Header extends StatelessWidget {
                 notice.titleFor(language),
                 style: notice.isRead
                     ? theme.textTheme.titleMedium?.copyWith(
-                        color: colors.readText,
+                        color: isFaded ? colors.readText : null,
                         fontWeight: FontWeight.w400,
                       )
                     : theme.textTheme.titleMedium,
@@ -186,7 +196,7 @@ class _Header extends StatelessWidget {
               Text(
                 '$time · ${notice.category.label}',
                 style: theme.textTheme.bodySmall?.copyWith(
-                  color: notice.isRead
+                  color: isFaded
                       ? colors.readText
                       : theme.colorScheme.onSurfaceVariant,
                 ),

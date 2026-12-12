@@ -102,6 +102,7 @@ abstract final class AppTheme {
       ),
       segmentedButtonTheme: SegmentedButtonThemeData(
         style: SegmentedButton.styleFrom(
+          foregroundColor: colors.accentText,
           selectedBackgroundColor: scheme.primary,
           selectedForegroundColor: scheme.onPrimary,
         ),
