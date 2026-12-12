@@ -1,0 +1,69 @@
+{
+  "app_title": "নোটিশ ১০১",
+  "notices": {
+    "title": "নোটিশ",
+    "unread_count": "{}টি অপঠিত",
+    "new": "নতুন",
+    "mark_all_read": "সব পঠিত করুন",
+    "mark_read": "পঠিত করুন",
+    "mark_unread": "অপঠিত করুন",
+    "open_attachment": "সংযুক্তি খুলুন",
+    "loading": "নোটিশ লোড হচ্ছে"
+  },
+  "filter": {
+    "all": "সব",
+    "unread": "অপঠিত"
+  },
+  "category": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "time": {
+    "just_now": "এইমাত্র",
+    "minutes_ago": "{} মিনিট আগে",
+    "hours_ago": "{} ঘণ্টা আগে",
+    "yesterday": "গতকাল"
+  },
+  "empty": {
+    "title": "এখনও কোনো নোটিশ নেই",
+    "body": "স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+    "unread_title": "সব পড়া হয়ে গেছে",
+    "unread_body": "আপনি সব নোটিশ পড়েছেন। নতুন নোটিশ এলে এখানে দেখা যাবে।",
+    "category_title": "এখানে এখনও কিছু নেই",
+    "category_body": "এই বিভাগে এখন কোনো নোটিশ নেই"
+  },
+  "error": {
+    "title": "নোটিশ লোড করা যায়নি",
+    "body": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
+  },
+  "snack": {
+    "read_failed": "পঠিত করা যায়নি",
+    "unread_failed": "অপঠিত করা যায়নি",
+    "read_all_failed": "সব পঠিত করা যায়নি",
+    "refresh_failed": "নোটিশ রিফ্রেশ করা যায়নি",
+    "link_failed": "সংযুক্তি খোলা যায়নি",
+    "marked_read": "পঠিত করা হয়েছে",
+    "marked_unread": "অপঠিত করা হয়েছে"
+  },
+  "action": {
+    "retry": "আবার চেষ্টা",
+    "undo": "ফিরিয়ে নিন"
+  },
+  "settings": {
+    "title": "সেটিংস",
+    "language": "ভাষা",
+    "english": "English",
+    "bangla": "বাংলা",
+    "theme": "থিম",
+    "theme_system": "সিস্টেম",
+    "theme_light": "লাইট",
+    "theme_dark": "ডার্ক",
+    "debug": "ডিবাগ",
+    "fail_load": "পরের লোড ব্যর্থ করুন",
+    "fail_load_hint": "এরপর টেনে রিফ্রেশ করুন বা নিচে আবার লোড করুন",
+    "fail_save": "পরের সেভ ব্যর্থ করুন",
+    "fail_save_hint": "এরপর একটি অপঠিত নোটিশ খুলুন",
+    "reload": "তালিকা আবার লোড করুন"
+  }
+}
