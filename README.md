@@ -229,16 +229,17 @@ The release build was also checked by hand on an Android 16 emulator (Pixel 7).
 The app was built with Claude Code. It wrote the code, tests and documentation, and took
 the screenshots and recording.
 
-[**AI_PROMPTS.md**](AI_PROMPTS.md) has two parts: every prompt used, word for word and in
-order, and prompt templates for future work. The templates were written afterwards and
-were not used to build the app:
-
-| Template | Use it to |
+| File | What is in it |
 |---|---|
-| [Add a feature](AI_PROMPTS.md#add-a-feature) | Add search while keeping the project's rules |
-| [Review the save logic](AI_PROMPTS.md#review-the-save-logic) | Look for race conditions, with a failing test as proof |
-| [Connect a real server](AI_PROMPTS.md#connect-a-real-server) | Replace the mock and touch only the data layer |
-| [Check accessibility](AI_PROMPTS.md#check-accessibility) | Review text size, contrast and screen reader support |
+| [AI_USAGE_LOG.md](AI_USAGE_LOG.md) | Every prompt used, word for word and in order |
+| [AI_PROMPTS.md](AI_PROMPTS.md) | A playbook of 12 engineered prompts to build, check and extend an app like this one. Claude wrote it after the app was finished. |
+
+A few from the playbook:
+
+- [Read the brief](AI_PROMPTS.md#2-read-the-brief): find contradictions before writing code
+- [Optimistic saves](AI_PROMPTS.md#5-optimistic-saves): list the failure cases and compare two designs
+- [Race condition review](AI_PROMPTS.md#8-race-condition-review): report only what a failing test can prove
+- [Check on a device](AI_PROMPTS.md#10-check-on-a-device): look at every state, not only test results
 
 ---
 
