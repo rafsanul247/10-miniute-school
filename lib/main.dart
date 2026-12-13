@@ -9,7 +9,7 @@ import 'features/notices/domain/notice_repository.dart';
 import 'features/settings/data/settings_repository_impl.dart';
 import 'features/settings/domain/settings_repository.dart';
 
-/// The only place that knows both the contracts and their implementations.
+
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await EasyLocalization.ensureInitialized();

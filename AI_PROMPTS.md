@@ -1,8 +1,5 @@
 # Prompt playbook
 
-Engineered prompts for building an app like Notice 101 step by step, then reviewing and
-extending it. Claude wrote them after the app was finished, based on what the work
-turned out to need.
 
 | Build | Check | Extend |
 |---|---|---|
