@@ -229,10 +229,8 @@ The release build was also checked by hand on an Android 16 emulator (Pixel 7).
 The app was built with Claude Code. It wrote the code, tests and documentation, and took
 the screenshots and recording.
 
-| File | What is in it |
-|---|---|
-| [AI_USAGE_LOG.md](AI_USAGE_LOG.md) | Every prompt used, word for word and in order |
-| [AI_PROMPTS.md](AI_PROMPTS.md) | A playbook of 12 engineered prompts to build, check and extend an app like this one. Claude wrote it after the app was finished. |
+[**AI_PROMPTS.md**](AI_PROMPTS.md) is a playbook of 12 engineered prompts to build, check
+and extend an app like this one. Claude wrote it after the app was finished.
 
 A few from the playbook:
 

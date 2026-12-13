@@ -2,7 +2,7 @@
 
 Engineered prompts for building an app like Notice 101 step by step, then reviewing and
 extending it. Claude wrote them after the app was finished, based on what the work
-turned out to need. The prompts actually used are in [AI_USAGE_LOG.md](AI_USAGE_LOG.md).
+turned out to need.
 
 | Build | Check | Extend |
 |---|---|---|
