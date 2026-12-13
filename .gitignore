@@ -49,3 +49,6 @@ app.*.map.json
 
 # Local emulator / tool output
 /.claude/
+
+# Private notes, not part of the submission
+/docs/
